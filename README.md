@@ -2,6 +2,10 @@
 
 # Laravel Rust Mailchimp
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-mailchimp/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mailchimp/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-mailchimp/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square)](LICENSE.md)
+
 Mailchimp Marketing API v3 client for [Laravel for Rust](https://laravel.com/rust): audiences (lists), members, campaigns, reports and automations. The datacenter is taken from the API key suffix. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-mailchimp](https://github.com/jeffersongoncalves/laravel-mailchimp).
