@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-mailchimp](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-mailchimp = "0.2"
+jeffersongoncalves-laravel-rust-mailchimp = "0.2"
 ```
 
 ```rust

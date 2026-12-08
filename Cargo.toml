@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-mailchimp"
+name = "jeffersongoncalves-laravel-rust-mailchimp"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Mailchimp Marketing API v3 client (lists, members, campaigns, rep
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-mailchimp"
 keywords = ["laravel", "mailchimp", "email-marketing", "api-client"]
+
+[lib]
+name = "laravel_rust_mailchimp"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
