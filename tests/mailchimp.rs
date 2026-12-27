@@ -108,8 +108,8 @@ async fn errors_use_detail() {
 
 #[tokio::test]
 async fn provider_registers_the_client() {
-    let mut env = Env::default();
-    env.set(vec![("MAILCHIMP_API_KEY".into(), "k-us5".into())]);
+    let env =
+        Env::from_iter::<Vec<(String, String)>>(vec![("MAILCHIMP_API_KEY".into(), "k-us5".into())]);
     let app = Application::configure()
         .replace_env(env)
         .with_providers(|providers| {
